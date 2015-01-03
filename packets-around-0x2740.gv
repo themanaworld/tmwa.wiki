@@ -1,0 +1,15 @@
+digraph
+{
+  node [shape="box"];
+  "0x0061" [label="Packet \N: change password"];
+  "0x0061...pre" [label="1 more", style="dashed"];
+  "0x0062" [label="Packet \N: change password result"];
+  "0x0062...post" [label="1 more", style="dashed"];
+  "0x2740" [label="Packet \N: change password", style="filled"];
+  "0x2741" [label="Packet \N: change password result"];
+  "0x0061" -> "0x2740";
+  "0x0061...pre" -> "0x0061";
+  "0x0062" -> "0x0062...post";
+  "0x2740" -> "0x2741";
+  "0x2741" -> "0x0062";
+}

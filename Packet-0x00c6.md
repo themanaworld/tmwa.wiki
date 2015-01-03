@@ -1,3 +1,10 @@
-Packet 0x00c6: "npc buy prompt"
+Packet 0x00c6: "npc shop buy select result"
 
-UNDOCUMENTED
+pre:  [[Packet 0x00c5]]
+
+post: [[Packet 0x00c8]]
+
+List of items you can buy from the shop.
+
+
+![](packets-around-0x00c6.png)

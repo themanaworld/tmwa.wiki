@@ -1,3 +1,10 @@
-Packet 0x2af9: "add map server result"
+Packet 0x2af9: "server connect map result"
 
-UNDOCUMENTED
+pre:  [[Packet 0x2af8]]
+
+post: FINISH, SCRIPT, [[Packet 0x2afa]]
+
+Did I auth?
+
+
+![](packets-around-0x2af9.png)

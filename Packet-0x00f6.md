@@ -1,3 +1,10 @@
-Packet 0x00f6: "remove item from storage"
+Packet 0x00f6: "storage removed notify"
 
-UNDOCUMENTED
+pre:  [[Packet 0x00f5]]
+
+post: PRETTY
+
+Item was removed from your storage.
+
+
+![](packets-around-0x00f6.png)

@@ -1,0 +1,15 @@
+digraph
+{
+  node [shape="box"];
+  "0x00bb" [label="Packet \N: stat increase"];
+  "0x00bb...post" [label="3 more", style="dashed"];
+  "0x00bb...pre" [label="1 more", style="dashed"];
+  "0x00bc" [label="Packet \N: stat increase result", style="filled"];
+  "PRETTY";
+  "SCRIPT";
+  "0x00bb" -> "0x00bb...post";
+  "0x00bb" -> "0x00bc";
+  "0x00bb...pre" -> "0x00bb";
+  "0x00bc" -> "PRETTY";
+  "SCRIPT" -> "0x00bc";
+}

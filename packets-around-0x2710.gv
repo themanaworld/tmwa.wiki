@@ -1,0 +1,21 @@
+digraph
+{
+  node [shape="box"];
+  "0x2710" [label="Packet \N: server connect char", style="filled"];
+  "0x2711" [label="Packet \N: server connect char result"];
+  "0x2711...post" [label="2 more", style="dashed"];
+  "0x2732" [label="Packet \N: gm account list notify"];
+  "0x2732...pre" [label="4 more", style="dashed"];
+  "0x2b15" [label="Packet \N: gm account list notify"];
+  "0x2b15...post" [label="1 more", style="dashed"];
+  "0x2b15...pre" [label="1 more", style="dashed"];
+  "BOOT";
+  "0x2710" -> "0x2711";
+  "0x2710" -> "0x2732";
+  "0x2711" -> "0x2711...post";
+  "0x2732" -> "0x2b15";
+  "0x2732...pre" -> "0x2732";
+  "0x2b15" -> "0x2b15...post";
+  "0x2b15...pre" -> "0x2b15";
+  "BOOT" -> "0x2710";
+}

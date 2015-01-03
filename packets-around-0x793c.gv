@@ -1,0 +1,41 @@
+digraph
+{
+  node [shape="box"];
+  "0x00ac" [label="Packet \N: unequip item result"];
+  "0x00ac...post" [label="1 more", style="dashed"];
+  "0x00ac...pre" [label="12 more", style="dashed"];
+  "0x01d7" [label="Packet \N: being change look"];
+  "0x01d7...post" [label="1 more", style="dashed"];
+  "0x01d7...pre" [label="14 more", style="dashed"];
+  "0x2723" [label="Packet \N: changesex result/notify"];
+  "0x2723...pre" [label="1 more", style="dashed"];
+  "0x2b01" [label="Packet \N: character save"];
+  "0x2b01...post" [label="1 more", style="dashed"];
+  "0x2b01...pre" [label="6 more", style="dashed"];
+  "0x2b0d" [label="Packet \N: sex changed notify"];
+  "0x3011" [label="Packet \N: save storage"];
+  "0x3011...post" [label="1 more", style="dashed"];
+  "0x3011...pre" [label="6 more", style="dashed"];
+  "0x793c" [label="Packet \N: change sex", style="filled"];
+  "0x793d" [label="Packet \N: change sex result"];
+  "0x793d...post" [label="1 more", style="dashed"];
+  "ADMIN";
+  "0x00ac" -> "0x00ac...post";
+  "0x00ac...pre" -> "0x00ac";
+  "0x01d7" -> "0x01d7...post";
+  "0x01d7...pre" -> "0x01d7";
+  "0x2723" -> "0x2b0d";
+  "0x2723...pre" -> "0x2723";
+  "0x2b01" -> "0x2b01...post";
+  "0x2b01...pre" -> "0x2b01";
+  "0x2b0d" -> "0x00ac";
+  "0x2b0d" -> "0x01d7";
+  "0x2b0d" -> "0x2b01";
+  "0x2b0d" -> "0x3011";
+  "0x3011" -> "0x3011...post";
+  "0x3011...pre" -> "0x3011";
+  "0x793c" -> "0x2723";
+  "0x793c" -> "0x793d";
+  "0x793d" -> "0x793d...post";
+  "ADMIN" -> "0x793c";
+}

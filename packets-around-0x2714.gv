@@ -1,0 +1,9 @@
+digraph
+{
+  node [shape="box"];
+  "0x2714" [label="Packet \N: online count notify", style="filled"];
+  "IDLE";
+  "TIMER";
+  "0x2714" -> "IDLE";
+  "TIMER" -> "0x2714";
+}

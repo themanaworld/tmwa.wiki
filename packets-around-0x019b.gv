@@ -1,0 +1,45 @@
+digraph
+{
+  node [shape="box"];
+  "0x007d" [label="Packet \N: map loaded"];
+  "0x007d...post" [label="21 more", style="dashed"];
+  "0x0089";
+  "0x0091" [label="Packet \N: change map notify"];
+  "0x0091...pre" [label="5 more", style="dashed"];
+  "0x009f" [label="Packet \N: item pickup"];
+  "0x009f...post" [label="6 more", style="dashed"];
+  "0x009f...pre" [label="1 more", style="dashed"];
+  "0x00b2" [label="Packet \N: respawn or switch character"];
+  "0x00b2...post" [label="5 more", style="dashed"];
+  "0x00b2...pre" [label="2 more", style="dashed"];
+  "0x019b" [label="Packet \N: being effect", style="filled"];
+  "0x2afd" [label="Packet \N: character auth success"];
+  "0x2afd...post" [label="4 more", style="dashed"];
+  "0x2afd...pre" [label="1 more", style="dashed"];
+  "FINISH";
+  "GM";
+  "MAGIC";
+  "PRETTY";
+  "SCRIPT";
+  "TIMER";
+  "0x007d" -> "0x007d...post";
+  "0x007d" -> "0x019b";
+  "0x0089" -> "0x019b" [style="dashed", weight="0"];
+  "0x0091" -> "0x007d";
+  "0x0091...pre" -> "0x0091";
+  "0x009f" -> "0x0091";
+  "0x009f" -> "0x009f...post";
+  "0x009f...pre" -> "0x009f";
+  "0x00b2" -> "0x0091";
+  "0x00b2" -> "0x00b2...post";
+  "0x00b2...pre" -> "0x00b2";
+  "0x019b" -> "PRETTY";
+  "0x2afd" -> "0x0091";
+  "0x2afd" -> "0x2afd...post";
+  "0x2afd...pre" -> "0x2afd";
+  "FINISH" -> "0x019b";
+  "GM" -> "0x019b";
+  "MAGIC" -> "0x019b";
+  "SCRIPT" -> "0x019b";
+  "TIMER" -> "0x019b";
+}

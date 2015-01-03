@@ -1,0 +1,34 @@
+digraph
+{
+  node [shape="box"];
+  "0x0096" [label="Packet \N: whisper"];
+  "0x0096...post" [label="2 more", style="dashed"];
+  "0x0096...pre" [label="1 more", style="dashed"];
+  "0x0097" [label="Packet \N: receive whisper", style="filled"];
+  "0x0108" [label="Packet \N: party message"];
+  "0x0108...post" [label="2 more", style="dashed"];
+  "0x0108...pre" [label="1 more", style="dashed"];
+  "0x3001" [label="Packet \N: whisper remote begin"];
+  "0x3001...post" [label="1 more", style="dashed"];
+  "0x3003" [label="Packet \N: wgm remote begin"];
+  "0x3003...pre" [label="1 more", style="dashed"];
+  "0x3801" [label="Packet \N: whisper remote forward"];
+  "0x3801...post" [label="1 more", style="dashed"];
+  "0x3803" [label="Packet \N: wgm remote forward"];
+  "PRETTY";
+  "0x0096" -> "0x0096...post";
+  "0x0096" -> "0x0097";
+  "0x0096" -> "0x3001";
+  "0x0096...pre" -> "0x0096";
+  "0x0097" -> "PRETTY";
+  "0x0108" -> "0x0108...post";
+  "0x0108" -> "0x3003";
+  "0x0108...pre" -> "0x0108";
+  "0x3001" -> "0x3001...post";
+  "0x3001" -> "0x3801";
+  "0x3003" -> "0x3803";
+  "0x3003...pre" -> "0x3003";
+  "0x3801" -> "0x0097";
+  "0x3801" -> "0x3801...post";
+  "0x3803" -> "0x0097";
+}

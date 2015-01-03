@@ -1,0 +1,15 @@
+digraph
+{
+  node [shape="box"];
+  "0x2710" [label="Packet \N: server connect char"];
+  "0x2710...post" [label="1 more", style="dashed"];
+  "0x2710...pre" [label="1 more", style="dashed"];
+  "0x2711" [label="Packet \N: server connect char result", style="filled"];
+  "FINISH";
+  "IDLE";
+  "0x2710" -> "0x2710...post";
+  "0x2710" -> "0x2711";
+  "0x2710...pre" -> "0x2710";
+  "0x2711" -> "FINISH";
+  "0x2711" -> "IDLE";
+}

@@ -1,0 +1,25 @@
+digraph
+{
+  node [shape="box"];
+  "0x0108" [label="Packet \N: party message"];
+  "0x0108...post" [label="2 more", style="dashed"];
+  "0x0108...pre" [label="1 more", style="dashed"];
+  "0x2724" [label="Packet \N: block status", style="filled"];
+  "0x2731" [label="Packet \N: status or ban changed notify"];
+  "0x2731...pre" [label="4 more", style="dashed"];
+  "0x2b0e" [label="Packet \N: named char operation"];
+  "0x2b0e...post" [label="4 more", style="dashed"];
+  "0x2b0e...pre" [label="2 more", style="dashed"];
+  "0x2b14" [label="Packet \N: status or ban notify"];
+  "0x2b14...post" [label="1 more", style="dashed"];
+  "0x0108" -> "0x0108...post";
+  "0x0108" -> "0x2b0e";
+  "0x0108...pre" -> "0x0108";
+  "0x2724" -> "0x2731";
+  "0x2731" -> "0x2b14";
+  "0x2731...pre" -> "0x2731";
+  "0x2b0e" -> "0x2724";
+  "0x2b0e" -> "0x2b0e...post";
+  "0x2b0e...pre" -> "0x2b0e";
+  "0x2b14" -> "0x2b14...post";
+}

@@ -1,3 +1,10 @@
-Packet 0x006f: "delete character succeeded"
+Packet 0x006f: "delete character success"
 
-UNDOCUMENTED
+pre:  [[Packet 0x0068]]
+
+post: PRETTY
+
+Character successfully deleted.
+
+
+![](packets-around-0x006f.png)

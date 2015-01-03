@@ -1,3 +1,10 @@
-Packet 0x00fc: "party invite request"
+Packet 0x00fc: "party invite"
 
-UNDOCUMENTED
+pre:  HUMAN
+
+post: [[Packet 0x00fd]], [[Packet 0x00fe]]
+
+Invite player to your party.
+
+
+![](packets-around-0x00fc.png)

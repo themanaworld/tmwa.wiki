@@ -1,10 +1,10 @@
-Packet 0x0061: "change password request"
+Packet 0x0061: "change password"
 
-pre:  none
+pre:  HUMAN
 
 post: [[Packet 0x2740]]
 
 Sent by a client to the character server to request a password change.
 
 
-![](packets-near-0x0061.png)
+![](packets-around-0x0061.png)

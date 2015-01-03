@@ -1,0 +1,32 @@
+digraph
+{
+  node [shape="box"];
+  "0x0066" [label="Packet \N: select character"];
+  "0x0066...post" [label="1 more", style="dashed"];
+  "0x0071" [label="Packet \N: select character success", style="filled"];
+  "0x0072" [label="Packet \N: connect map"];
+  "0x0072...pre" [label="1 more", style="dashed"];
+  "0x0081" [label="Packet \N: connect foo error"];
+  "0x0081...post" [label="1 more", style="dashed"];
+  "0x0081...pre" [label="7 more", style="dashed"];
+  "0x2afc" [label="Packet \N: character auth"];
+  "0x2afd" [label="Packet \N: character auth success"];
+  "0x2afd...post" [label="4 more", style="dashed"];
+  "0x2afe" [label="Packet \N: character auth error"];
+  "0x2afe...pre" [label="2 more", style="dashed"];
+  "0x0066" -> "0x0066...post";
+  "0x0066" -> "0x0071";
+  "0x0066" -> "0x0081";
+  "0x0071" -> "0x0072";
+  "0x0072" -> "0x0081";
+  "0x0072" -> "0x2afc";
+  "0x0072...pre" -> "0x0072";
+  "0x0081" -> "0x0081...post";
+  "0x0081...pre" -> "0x0081";
+  "0x2afc" -> "0x2afd";
+  "0x2afc" -> "0x2afe";
+  "0x2afd" -> "0x0081";
+  "0x2afd" -> "0x2afd...post";
+  "0x2afe" -> "0x0081";
+  "0x2afe...pre" -> "0x2afe";
+}

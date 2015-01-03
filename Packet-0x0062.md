@@ -1,8 +1,8 @@
-Packet 0x0062: "change password response"
+Packet 0x0062: "change password result"
 
 pre:  [[Packet 0x2741]]
 
-post: none
+post: PRETTY
 
 Sent by the character server with the response of a password change request.
 
@@ -13,4 +13,4 @@ Status:
     3: The new password was too short.
 
 
-![](packets-near-0x0062.png)
+![](packets-around-0x0062.png)

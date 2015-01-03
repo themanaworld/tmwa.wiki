@@ -1,3 +1,10 @@
-Packet 0x7955: "reload gm signal"
+Packet 0x7955: "reload gm"
 
-UNDOCUMENTED
+pre:  ADMIN
+
+post: [[Packet 0x2732]]
+
+Reload GM file request.
+
+
+![](packets-around-0x7955.png)

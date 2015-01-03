@@ -1,0 +1,37 @@
+digraph
+{
+  node [shape="box"];
+  "0x0071" [label="Packet \N: select character success"];
+  "0x0071...pre" [label="1 more", style="dashed"];
+  "0x0072" [label="Packet \N: connect map"];
+  "0x0072...post" [label="1 more", style="dashed"];
+  "0x0073" [label="Packet \N: connect map success"];
+  "0x0073...post" [label="1 more", style="dashed"];
+  "0x007e" [label="Packet \N: ping"];
+  "0x007e...pre" [label="1 more", style="dashed"];
+  "0x007f" [label="Packet \N: pong", style="filled"];
+  "0x0092" [label="Packet \N: change map server notify"];
+  "0x0092...post" [label="1 more", style="dashed"];
+  "0x0092...pre" [label="1 more", style="dashed"];
+  "0x2afc" [label="Packet \N: character auth"];
+  "0x2afc...post" [label="1 more", style="dashed"];
+  "0x2afd" [label="Packet \N: character auth success"];
+  "0x2afd...post" [label="4 more", style="dashed"];
+  "NOTHING";
+  "0x0071" -> "0x0072";
+  "0x0071...pre" -> "0x0071";
+  "0x0072" -> "0x0072...post";
+  "0x0072" -> "0x2afc";
+  "0x0073" -> "0x0073...post";
+  "0x0073" -> "0x007e";
+  "0x007e" -> "0x007f";
+  "0x007e...pre" -> "0x007e";
+  "0x007f" -> "NOTHING";
+  "0x0092" -> "0x0072";
+  "0x0092" -> "0x0092...post";
+  "0x0092...pre" -> "0x0092";
+  "0x2afc" -> "0x2afc...post";
+  "0x2afc" -> "0x2afd";
+  "0x2afd" -> "0x0073";
+  "0x2afd" -> "0x2afd...post";
+}

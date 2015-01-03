@@ -1,0 +1,25 @@
+digraph
+{
+  node [shape="box"];
+  "0x009a" [label="Packet \N: gm announcement notify"];
+  "0x009a...post" [label="1 more", style="dashed"];
+  "0x009a...pre" [label="2 more", style="dashed"];
+  "0x00c0" [label="Packet \N: emote notify"];
+  "0x00c0...post" [label="1 more", style="dashed"];
+  "0x00c0...pre" [label="13 more", style="dashed"];
+  "0x3000" [label="Packet \N: gm broadcast begin", style="filled"];
+  "0x3800" [label="Packet \N: gm broadcast forward"];
+  "0x3800...pre" [label="1 more", style="dashed"];
+  "GM";
+  "SCRIPT";
+  "0x009a" -> "0x009a...post";
+  "0x009a...pre" -> "0x009a";
+  "0x00c0" -> "0x00c0...post";
+  "0x00c0...pre" -> "0x00c0";
+  "0x3000" -> "0x3800";
+  "0x3800" -> "0x009a";
+  "0x3800" -> "0x00c0";
+  "0x3800...pre" -> "0x3800";
+  "GM" -> "0x3000";
+  "SCRIPT" -> "0x3000";
+}

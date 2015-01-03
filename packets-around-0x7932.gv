@@ -1,0 +1,47 @@
+digraph
+{
+  node [shape="box"];
+  "0x2730" [label="Packet \N: account deleted notify"];
+  "0x2afe" [label="Packet \N: character auth error"];
+  "0x2afe...post" [label="1 more", style="dashed"];
+  "0x2afe...pre" [label="2 more", style="dashed"];
+  "0x2b12" [label="Packet \N: divorce notify"];
+  "0x2b12...post" [label="1 more", style="dashed"];
+  "0x2b12...pre" [label="2 more", style="dashed"];
+  "0x2b13" [label="Packet \N: account delete notify"];
+  "0x2b13...post" [label="1 more", style="dashed"];
+  "0x3821" [label="Packet \N: party needinfo result"];
+  "0x3821...post" [label="3 more", style="dashed"];
+  "0x3821...pre" [label="6 more", style="dashed"];
+  "0x3824" [label="Packet \N: party leave notify"];
+  "0x3824...post" [label="2 more", style="dashed"];
+  "0x3824...pre" [label="3 more", style="dashed"];
+  "0x3826" [label="Packet \N: party broken notify"];
+  "0x3826...post" [label="2 more", style="dashed"];
+  "0x3826...pre" [label="4 more", style="dashed"];
+  "0x7932" [label="Packet \N: account delete", style="filled"];
+  "0x7933" [label="Packet \N: account delete result"];
+  "0x7933...post" [label="1 more", style="dashed"];
+  "ADMIN";
+  "0x2730" -> "0x2afe";
+  "0x2730" -> "0x2b12";
+  "0x2730" -> "0x2b13";
+  "0x2730" -> "0x3821";
+  "0x2730" -> "0x3824";
+  "0x2730" -> "0x3826";
+  "0x2afe" -> "0x2afe...post";
+  "0x2afe...pre" -> "0x2afe";
+  "0x2b12" -> "0x2b12...post";
+  "0x2b12...pre" -> "0x2b12";
+  "0x2b13" -> "0x2b13...post";
+  "0x3821" -> "0x3821...post";
+  "0x3821...pre" -> "0x3821";
+  "0x3824" -> "0x3824...post";
+  "0x3824...pre" -> "0x3824";
+  "0x3826" -> "0x3826...post";
+  "0x3826...pre" -> "0x3826";
+  "0x7932" -> "0x2730";
+  "0x7932" -> "0x7933";
+  "0x7933" -> "0x7933...post";
+  "ADMIN" -> "0x7932";
+}

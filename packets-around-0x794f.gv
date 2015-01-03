@@ -1,0 +1,13 @@
+digraph
+{
+  node [shape="box"];
+  "0x794e" [label="Packet \N: broadcast message"];
+  "0x794e...post" [label="1 more", style="dashed"];
+  "0x794e...pre" [label="1 more", style="dashed"];
+  "0x794f" [label="Packet \N: broadcast message result", style="filled"];
+  "IDLE";
+  "0x794e" -> "0x794e...post";
+  "0x794e" -> "0x794f";
+  "0x794e...pre" -> "0x794e";
+  "0x794f" -> "IDLE";
+}

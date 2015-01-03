@@ -1,0 +1,11 @@
+digraph
+{
+  node [shape="box"];
+  "0x7934" [label="Packet \N: password change"];
+  "0x7934...pre" [label="1 more", style="dashed"];
+  "0x7935" [label="Packet \N: password change result", style="filled"];
+  "IDLE";
+  "0x7934" -> "0x7935";
+  "0x7934...pre" -> "0x7934";
+  "0x7935" -> "IDLE";
+}

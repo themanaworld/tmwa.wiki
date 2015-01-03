@@ -1,0 +1,11 @@
+digraph
+{
+  node [shape="box"];
+  "0x009b" [label="Packet \N: face direction", style="filled"];
+  "0x009c" [label="Packet \N: face direction notify"];
+  "0x009c...post" [label="1 more", style="dashed"];
+  "HUMAN";
+  "0x009b" -> "0x009c";
+  "0x009c" -> "0x009c...post";
+  "HUMAN" -> "0x009b";
+}

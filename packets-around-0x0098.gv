@@ -1,0 +1,24 @@
+digraph
+{
+  node [shape="box"];
+  "0x0096" [label="Packet \N: whisper"];
+  "0x0096...post" [label="2 more", style="dashed"];
+  "0x0096...pre" [label="1 more", style="dashed"];
+  "0x0098" [label="Packet \N: whisper result", style="filled"];
+  "0x3001" [label="Packet \N: whisper remote begin"];
+  "0x3001...post" [label="1 more", style="dashed"];
+  "0x3002" [label="Packet \N: whisper remote forward result"];
+  "0x3002...pre" [label="1 more", style="dashed"];
+  "0x3802" [label="Packet \N: whisper remote begin result"];
+  "PRETTY";
+  "0x0096" -> "0x0096...post";
+  "0x0096" -> "0x0098";
+  "0x0096" -> "0x3001";
+  "0x0096...pre" -> "0x0096";
+  "0x0098" -> "PRETTY";
+  "0x3001" -> "0x3001...post";
+  "0x3001" -> "0x3802";
+  "0x3002" -> "0x3802";
+  "0x3002...pre" -> "0x3002";
+  "0x3802" -> "0x0098";
+}

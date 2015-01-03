@@ -1,0 +1,23 @@
+digraph
+{
+  node [shape="box"];
+  "0x0064" [label="Packet \N: account login"];
+  "0x0064...post" [label="3 more", style="dashed"];
+  "0x0064...pre" [label="1 more", style="dashed"];
+  "0x006a" [label="Packet \N: account login error", style="filled"];
+  "0x7530" [label="Packet \N: version"];
+  "0x7530...pre" [label="2 more", style="dashed"];
+  "0x7531" [label="Packet \N: version result"];
+  "0x7919" [label="Packet \N: admin auth result"];
+  "0x7919...pre" [label="1 more", style="dashed"];
+  "PRETTY";
+  "0x0064" -> "0x0064...post";
+  "0x0064" -> "0x006a";
+  "0x0064...pre" -> "0x0064";
+  "0x006a" -> "PRETTY";
+  "0x7530" -> "0x7531";
+  "0x7530...pre" -> "0x7530";
+  "0x7531" -> "0x0064";
+  "0x7919" -> "0x7530";
+  "0x7919...pre" -> "0x7919";
+}

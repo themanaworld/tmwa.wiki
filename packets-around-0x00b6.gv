@@ -1,0 +1,42 @@
+digraph
+{
+  node [shape="box"];
+  "0x0085";
+  "0x0089";
+  "0x008c";
+  "0x0090" [label="Packet \N: npc click"];
+  "0x0090...post" [label="4 more", style="dashed"];
+  "0x0090...pre" [label="1 more", style="dashed"];
+  "0x009f";
+  "0x00b6" [label="Packet \N: (reverse) script close", style="filled"];
+  "0x00b8";
+  "0x00b9";
+  "0x00e6";
+  "0x00f7";
+  "0x0143";
+  "0x0146" [label="Packet \N: (reverse) script close response"];
+  "0x0146...post" [label="2 more", style="dashed"];
+  "0x01d5";
+  "GM";
+  "MAGIC";
+  "SCRIPT";
+  "0x0085" -> "0x00b6" [style="dashed", weight="0"];
+  "0x0089" -> "0x00b6" [style="dashed", weight="0"];
+  "0x008c" -> "0x00b6" [style="dashed", weight="0"];
+  "0x0090" -> "0x0090...post";
+  "0x0090" -> "0x00b6";
+  "0x0090...pre" -> "0x0090";
+  "0x009f" -> "0x00b6" [style="dashed", weight="0"];
+  "0x00b6" -> "0x0146";
+  "0x00b8" -> "0x00b6" [style="dashed", weight="0"];
+  "0x00b9" -> "0x00b6" [style="dashed", weight="0"];
+  "0x00e6" -> "0x00b6" [style="dashed", weight="0"];
+  "0x00f7" -> "0x00b6" [style="dashed", weight="0"];
+  "0x0143" -> "0x00b6" [style="dashed", weight="0"];
+  "0x0146" -> "0x00b6" [style="dashed", weight="0"];
+  "0x0146" -> "0x0146...post";
+  "0x01d5" -> "0x00b6" [style="dashed", weight="0"];
+  "GM" -> "0x00b6";
+  "MAGIC" -> "0x00b6";
+  "SCRIPT" -> "0x00b6";
+}

@@ -1,0 +1,11 @@
+digraph
+{
+  node [shape="box"];
+  "0x7940" [label="Packet \N: change email", style="filled"];
+  "0x7941" [label="Packet \N: change email result"];
+  "0x7941...post" [label="1 more", style="dashed"];
+  "ADMIN";
+  "0x7940" -> "0x7941";
+  "0x7941" -> "0x7941...post";
+  "ADMIN" -> "0x7940";
+}

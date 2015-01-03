@@ -1,0 +1,15 @@
+digraph
+{
+  node [shape="box"];
+  "0x7952" [label="Packet \N: account name info"];
+  "0x7952...pre" [label="1 more", style="dashed"];
+  "0x7953" [label="Packet \N: account info result", style="filled"];
+  "0x7954" [label="Packet \N: account id info"];
+  "0x7954...pre" [label="1 more", style="dashed"];
+  "IDLE";
+  "0x7952" -> "0x7953";
+  "0x7952...pre" -> "0x7952";
+  "0x7953" -> "IDLE";
+  "0x7954" -> "0x7953";
+  "0x7954...pre" -> "0x7954";
+}

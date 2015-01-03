@@ -1,0 +1,9 @@
+digraph
+{
+  node [shape="box"];
+  "0x0118" [label="Packet \N: attack stop", style="filled"];
+  "HUMAN";
+  "IDLE";
+  "0x0118" -> "IDLE";
+  "HUMAN" -> "0x0118";
+}

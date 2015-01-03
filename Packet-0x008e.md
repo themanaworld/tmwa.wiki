@@ -1,3 +1,10 @@
-Packet 0x008e: "player chat"
+Packet 0x008e: "global chat result"
 
-UNDOCUMENTED
+pre:  OTHER, [[Packet 0x008c]]
+
+post: PRETTY
+
+You talked.
+
+
+![](packets-around-0x008e.png)

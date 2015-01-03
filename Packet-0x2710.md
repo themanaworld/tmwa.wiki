@@ -1,3 +1,10 @@
-Packet 0x2710: "add char server request"
+Packet 0x2710: "server connect char"
 
-UNDOCUMENTED
+pre:  BOOT
+
+post: [[Packet 0x2711]], [[Packet 0x2732]]
+
+Become an authenticated char server.
+
+
+![](packets-around-0x2710.png)

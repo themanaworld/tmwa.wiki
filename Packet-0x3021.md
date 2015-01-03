@@ -1,3 +1,10 @@
-Packet 0x3021: "request party info"
+Packet 0x3021: "party needinfo"
 
-UNDOCUMENTED
+pre:  [[Packet 0x2afd]]
+
+post: [[Packet 0x3821]]
+
+Request full info about a party.
+
+
+![](packets-around-0x3021.png)

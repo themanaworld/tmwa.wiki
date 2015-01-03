@@ -1,3 +1,10 @@
-Packet 0x7532: "shutdown please"
+Packet 0x7532: "disconnect"
 
-UNDOCUMENTED
+pre:  HUMAN
+
+post: FINISH
+
+Request from client or ladmin to disconnect.
+
+
+![](packets-around-0x7532.png)

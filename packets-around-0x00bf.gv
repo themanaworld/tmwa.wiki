@@ -1,0 +1,21 @@
+digraph
+{
+  node [shape="box"];
+  "0x00bf" [label="Packet \N: emote", style="filled"];
+  "0x00c0" [label="Packet \N: emote notify"];
+  "0x00c0...post" [label="1 more", style="dashed"];
+  "0x00c0...pre" [label="13 more", style="dashed"];
+  "0x0110" [label="Packet \N: skill failed"];
+  "0x0110...post" [label="1 more", style="dashed"];
+  "0x0110...pre" [label="4 more", style="dashed"];
+  "HUMAN";
+  "TIMER";
+  "0x00bf" -> "0x00c0";
+  "0x00bf" -> "0x0110";
+  "0x00c0" -> "0x00c0...post";
+  "0x00c0...pre" -> "0x00c0";
+  "0x0110" -> "0x0110...post";
+  "0x0110...pre" -> "0x0110";
+  "HUMAN" -> "0x00bf";
+  "TIMER" -> "0x00bf";
+}

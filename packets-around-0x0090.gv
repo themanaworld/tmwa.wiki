@@ -1,0 +1,45 @@
+digraph
+{
+  node [shape="box"];
+  "0x0080" [label="Packet \N: remove being notify"];
+  "0x0080...post" [label="1 more", style="dashed"];
+  "0x0080...pre" [label="13 more", style="dashed"];
+  "0x0090" [label="Packet \N: npc click", style="filled"];
+  "0x00b4" [label="Packet \N: script message notify"];
+  "0x00b4...post" [label="1 more", style="dashed"];
+  "0x00b4...pre" [label="2 more", style="dashed"];
+  "0x00b6" [label="Packet \N: (reverse) script close"];
+  "0x00b6...pre" [label="3 more", style="dashed"];
+  "0x00c0";
+  "0x00c4" [label="Packet \N: npc click result shop"];
+  "0x00c4...pre" [label="2 more", style="dashed"];
+  "0x00c5" [label="Packet \N: npc shop buy/sell select"];
+  "0x00c6" [label="Packet \N: npc shop buy select result"];
+  "0x00c6...post" [label="1 more", style="dashed"];
+  "0x00c7" [label="Packet \N: npc shop sell select result"];
+  "0x00c7...post" [label="1 more", style="dashed"];
+  "0x0146" [label="Packet \N: (reverse) script close response"];
+  "0x0146...post" [label="2 more", style="dashed"];
+  "HUMAN";
+  "SCRIPT";
+  "0x0080" -> "0x0080...post";
+  "0x0080...pre" -> "0x0080";
+  "0x0090" -> "0x0080";
+  "0x0090" -> "0x00b4";
+  "0x0090" -> "0x00b6";
+  "0x0090" -> "0x00c0" [style="dashed", weight="0"];
+  "0x0090" -> "0x00c4";
+  "0x0090" -> "SCRIPT";
+  "0x00b4" -> "0x00b4...post";
+  "0x00b4...pre" -> "0x00b4";
+  "0x00b6" -> "0x0146";
+  "0x00b6...pre" -> "0x00b6";
+  "0x00c4" -> "0x00c5";
+  "0x00c4...pre" -> "0x00c4";
+  "0x00c5" -> "0x00c6";
+  "0x00c5" -> "0x00c7";
+  "0x00c6" -> "0x00c6...post";
+  "0x00c7" -> "0x00c7...post";
+  "0x0146" -> "0x0146...post";
+  "HUMAN" -> "0x0090";
+}

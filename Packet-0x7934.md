@@ -1,3 +1,10 @@
-Packet 0x7934: "password change request"
+Packet 0x7934: "password change"
 
-UNDOCUMENTED
+pre:  ADMIN
+
+post: [[Packet 0x7935]]
+
+Change password request.
+
+
+![](packets-around-0x7934.png)

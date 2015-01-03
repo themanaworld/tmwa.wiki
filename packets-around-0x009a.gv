@@ -1,0 +1,23 @@
+digraph
+{
+  node [shape="box"];
+  "0x009a" [label="Packet \N: gm announcement notify", style="filled"];
+  "0x2726" [label="Packet \N: broadcast"];
+  "0x2726...pre" [label="1 more", style="dashed"];
+  "0x3000" [label="Packet \N: gm broadcast begin"];
+  "0x3000...pre" [label="2 more", style="dashed"];
+  "0x3800" [label="Packet \N: gm broadcast forward"];
+  "0x3800...post" [label="1 more", style="dashed"];
+  "GM";
+  "PRETTY";
+  "SCRIPT";
+  "0x009a" -> "PRETTY";
+  "0x2726" -> "0x3800";
+  "0x2726...pre" -> "0x2726";
+  "0x3000" -> "0x3800";
+  "0x3000...pre" -> "0x3000";
+  "0x3800" -> "0x009a";
+  "0x3800" -> "0x3800...post";
+  "GM" -> "0x009a";
+  "SCRIPT" -> "0x009a";
+}

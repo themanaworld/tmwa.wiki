@@ -1,0 +1,9 @@
+digraph
+{
+  node [shape="box"];
+  "0x0212" [label="Packet \N: npc command", style="filled"];
+  "NOTHING";
+  "PRETTY";
+  "0x0212" -> "PRETTY";
+  "NOTHING" -> "0x0212";
+}

@@ -1,0 +1,13 @@
+digraph
+{
+  node [shape="box"];
+  "0x793e" [label="Packet \N: adjust gm level"];
+  "0x793e...post" [label="1 more", style="dashed"];
+  "0x793e...pre" [label="1 more", style="dashed"];
+  "0x793f" [label="Packet \N: adjust gm level result", style="filled"];
+  "IDLE";
+  "0x793e" -> "0x793e...post";
+  "0x793e" -> "0x793f";
+  "0x793e...pre" -> "0x793e";
+  "0x793f" -> "IDLE";
+}

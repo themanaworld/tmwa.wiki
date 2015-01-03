@@ -1,0 +1,25 @@
+digraph
+{
+  node [shape="box"];
+  "0x0085";
+  "0x0089";
+  "0x008c";
+  "0x0090" [label="Packet \N: npc click"];
+  "0x0090...post" [label="4 more", style="dashed"];
+  "0x0090...pre" [label="1 more", style="dashed"];
+  "0x009f";
+  "0x00b4" [label="Packet \N: script message notify", style="filled"];
+  "MAGIC";
+  "PRETTY";
+  "SCRIPT";
+  "0x0085" -> "0x00b4" [style="dashed", weight="0"];
+  "0x0089" -> "0x00b4" [style="dashed", weight="0"];
+  "0x008c" -> "0x00b4" [style="dashed", weight="0"];
+  "0x0090" -> "0x0090...post";
+  "0x0090" -> "0x00b4";
+  "0x0090...pre" -> "0x0090";
+  "0x009f" -> "0x00b4" [style="dashed", weight="0"];
+  "0x00b4" -> "PRETTY";
+  "MAGIC" -> "0x00b4";
+  "SCRIPT" -> "0x00b4";
+}

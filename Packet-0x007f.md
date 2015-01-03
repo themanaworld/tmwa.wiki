@@ -1,3 +1,10 @@
-Packet 0x007f: "server ping"
+Packet 0x007f: "pong"
 
-UNDOCUMENTED
+pre:  [[Packet 0x007e]]
+
+post: NOTHING
+
+Provide ping.
+
+
+![](packets-around-0x007f.png)

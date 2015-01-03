@@ -1,0 +1,13 @@
+digraph
+{
+  node [shape="box"];
+  "0x010e" [label="Packet \N: skill raise result", style="filled"];
+  "0x0112" [label="Packet \N: skill raise"];
+  "0x0112...post" [label="2 more", style="dashed"];
+  "0x0112...pre" [label="1 more", style="dashed"];
+  "PRETTY";
+  "0x010e" -> "PRETTY";
+  "0x0112" -> "0x010e";
+  "0x0112" -> "0x0112...post";
+  "0x0112...pre" -> "0x0112";
+}

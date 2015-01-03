@@ -1,0 +1,11 @@
+digraph
+{
+  node [shape="box"];
+  "0x7930" [label="Packet \N: account create"];
+  "0x7930...pre" [label="1 more", style="dashed"];
+  "0x7931" [label="Packet \N: account create result", style="filled"];
+  "IDLE";
+  "0x7930" -> "0x7931";
+  "0x7930...pre" -> "0x7930";
+  "0x7931" -> "IDLE";
+}

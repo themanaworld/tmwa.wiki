@@ -1,0 +1,15 @@
+digraph
+{
+  node [shape="box"];
+  "0x00f3" [label="Packet \N: storage put"];
+  "0x00f3...post" [label="5 more", style="dashed"];
+  "0x00f3...pre" [label="1 more", style="dashed"];
+  "0x00f4" [label="Packet \N: storage added notify", style="filled"];
+  "GM";
+  "PRETTY";
+  "0x00f3" -> "0x00f3...post";
+  "0x00f3" -> "0x00f4";
+  "0x00f3...pre" -> "0x00f3";
+  "0x00f4" -> "PRETTY";
+  "GM" -> "0x00f4";
+}

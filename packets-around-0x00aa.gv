@@ -1,0 +1,13 @@
+digraph
+{
+  node [shape="box"];
+  "0x00a9" [label="Packet \N: equip item"];
+  "0x00a9...post" [label="6 more", style="dashed"];
+  "0x00a9...pre" [label="1 more", style="dashed"];
+  "0x00aa" [label="Packet \N: equip item result", style="filled"];
+  "PRETTY";
+  "0x00a9" -> "0x00a9...post";
+  "0x00a9" -> "0x00aa";
+  "0x00a9...pre" -> "0x00a9";
+  "0x00aa" -> "PRETTY";
+}

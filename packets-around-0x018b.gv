@@ -1,0 +1,25 @@
+digraph
+{
+  node [shape="box"];
+  "0x00b2" [label="Packet \N: respawn or switch character"];
+  "0x00b2...post" [label="5 more", style="dashed"];
+  "0x00b2...pre" [label="1 more", style="dashed"];
+  "0x018a" [label="Packet \N: client quit"];
+  "0x018a...pre" [label="1 more", style="dashed"];
+  "0x018b" [label="Packet \N: client quit result", style="filled"];
+  "0x01d8" [label="Packet \N: player appear notify"];
+  "0x01d8...post" [label="1 more", style="dashed"];
+  "0x01d8...pre" [label="6 more", style="dashed"];
+  "GM";
+  "PRETTY";
+  "0x00b2" -> "0x00b2...post";
+  "0x00b2" -> "0x018b";
+  "0x00b2...pre" -> "0x00b2";
+  "0x018a" -> "0x018b";
+  "0x018a...pre" -> "0x018a";
+  "0x018b" -> "PRETTY";
+  "0x01d8" -> "0x00b2";
+  "0x01d8" -> "0x01d8...post";
+  "0x01d8...pre" -> "0x01d8";
+  "GM" -> "0x018b";
+}

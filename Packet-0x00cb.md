@@ -1,3 +1,10 @@
-Packet 0x00cb: "npc sell response"
+Packet 0x00cb: "npc shop sell result"
 
-UNDOCUMENTED
+pre:  [[Packet 0x00c9]]
+
+post: PRETTY
+
+Result of purchasing items.
+
+
+![](packets-around-0x00cb.png)

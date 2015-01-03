@@ -1,0 +1,24 @@
+digraph
+{
+  node [shape="box"];
+  "0x00f9" [label="Packet \N: party create"];
+  "0x00f9...post" [label="1 more", style="dashed"];
+  "0x00f9...pre" [label="1 more", style="dashed"];
+  "0x00fa" [label="Packet \N: party create result", style="filled"];
+  "0x3020" [label="Packet \N: party create"];
+  "0x3020...post" [label="1 more", style="dashed"];
+  "0x3020...pre" [label="1 more", style="dashed"];
+  "0x3820" [label="Packet \N: party create result"];
+  "GM";
+  "PRETTY";
+  "0x00f9" -> "0x00f9...post";
+  "0x00f9" -> "0x00fa";
+  "0x00f9" -> "0x3020";
+  "0x00f9...pre" -> "0x00f9";
+  "0x00fa" -> "PRETTY";
+  "0x3020" -> "0x3020...post";
+  "0x3020" -> "0x3820";
+  "0x3020...pre" -> "0x3020";
+  "0x3820" -> "0x00fa";
+  "GM" -> "0x00fa";
+}

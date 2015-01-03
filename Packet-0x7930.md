@@ -1,3 +1,10 @@
-Packet 0x7930: "account create request"
+Packet 0x7930: "account create"
 
-UNDOCUMENTED
+pre:  ADMIN
+
+post: [[Packet 0x7931]]
+
+Account creation request.
+
+
+![](packets-around-0x7930.png)

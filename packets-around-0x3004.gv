@@ -1,0 +1,15 @@
+digraph
+{
+  node [shape="box"];
+  "0x3004" [label="Packet \N: save account reg", style="filled"];
+  "0x3804" [label="Packet \N: account reg notify"];
+  "0x3804...post" [label="1 more", style="dashed"];
+  "0x3804...pre" [label="1 more", style="dashed"];
+  "MAGIC";
+  "SCRIPT";
+  "0x3004" -> "0x3804";
+  "0x3804" -> "0x3804...post";
+  "0x3804...pre" -> "0x3804";
+  "MAGIC" -> "0x3004";
+  "SCRIPT" -> "0x3004";
+}

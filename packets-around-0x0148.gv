@@ -1,0 +1,9 @@
+digraph
+{
+  node [shape="box"];
+  "0x0148" [label="Packet \N: being resurrected notify", style="filled"];
+  "GM";
+  "PRETTY";
+  "0x0148" -> "PRETTY";
+  "GM" -> "0x0148";
+}

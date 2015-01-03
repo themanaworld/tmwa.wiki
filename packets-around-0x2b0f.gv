@@ -1,0 +1,19 @@
+digraph
+{
+  node [shape="box"];
+  "0x0108" [label="Packet \N: party message"];
+  "0x0108...post" [label="2 more", style="dashed"];
+  "0x0108...pre" [label="1 more", style="dashed"];
+  "0x2b0e" [label="Packet \N: named char operation"];
+  "0x2b0e...post" [label="4 more", style="dashed"];
+  "0x2b0e...pre" [label="2 more", style="dashed"];
+  "0x2b0f" [label="Packet \N: named char operation result", style="filled"];
+  "IDLE";
+  "0x0108" -> "0x0108...post";
+  "0x0108" -> "0x2b0e";
+  "0x0108...pre" -> "0x0108";
+  "0x2b0e" -> "0x2b0e...post";
+  "0x2b0e" -> "0x2b0f";
+  "0x2b0e...pre" -> "0x2b0e";
+  "0x2b0f" -> "IDLE";
+}

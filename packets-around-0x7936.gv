@@ -1,0 +1,19 @@
+digraph
+{
+  node [shape="box"];
+  "0x2731" [label="Packet \N: status or ban changed notify"];
+  "0x2731...pre" [label="4 more", style="dashed"];
+  "0x2b14" [label="Packet \N: status or ban notify"];
+  "0x2b14...post" [label="1 more", style="dashed"];
+  "0x7936" [label="Packet \N: account state change", style="filled"];
+  "0x7937" [label="Packet \N: account state change result"];
+  "0x7937...post" [label="1 more", style="dashed"];
+  "ADMIN";
+  "0x2731" -> "0x2b14";
+  "0x2731...pre" -> "0x2731";
+  "0x2b14" -> "0x2b14...post";
+  "0x7936" -> "0x2731";
+  "0x7936" -> "0x7937";
+  "0x7937" -> "0x7937...post";
+  "ADMIN" -> "0x7936";
+}

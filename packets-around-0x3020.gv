@@ -1,0 +1,44 @@
+digraph
+{
+  node [shape="box"];
+  "0x00c0" [label="Packet \N: emote notify"];
+  "0x00c0...post" [label="1 more", style="dashed"];
+  "0x00c0...pre" [label="13 more", style="dashed"];
+  "0x00f9" [label="Packet \N: party create"];
+  "0x00f9...post" [label="1 more", style="dashed"];
+  "0x00f9...pre" [label="1 more", style="dashed"];
+  "0x00fa" [label="Packet \N: party create result"];
+  "0x00fa...post" [label="1 more", style="dashed"];
+  "0x00fa...pre" [label="1 more", style="dashed"];
+  "0x00fb" [label="Packet \N: party info notify"];
+  "0x00fb...post" [label="1 more", style="dashed"];
+  "0x00fb...pre" [label="7 more", style="dashed"];
+  "0x0101" [label="Packet \N: party option notify"];
+  "0x0101...post" [label="1 more", style="dashed"];
+  "0x0101...pre" [label="7 more", style="dashed"];
+  "0x3020" [label="Packet \N: party create", style="filled"];
+  "0x3820" [label="Packet \N: party create result"];
+  "0x3821" [label="Packet \N: party needinfo result"];
+  "0x3821...pre" [label="6 more", style="dashed"];
+  "GM";
+  "0x00c0" -> "0x00c0...post";
+  "0x00c0...pre" -> "0x00c0";
+  "0x00f9" -> "0x00f9...post";
+  "0x00f9" -> "0x00fa";
+  "0x00f9" -> "0x3020";
+  "0x00f9...pre" -> "0x00f9";
+  "0x00fa" -> "0x00fa...post";
+  "0x00fa...pre" -> "0x00fa";
+  "0x00fb" -> "0x00fb...post";
+  "0x00fb...pre" -> "0x00fb";
+  "0x0101" -> "0x0101...post";
+  "0x0101...pre" -> "0x0101";
+  "0x3020" -> "0x3820";
+  "0x3020" -> "0x3821";
+  "0x3820" -> "0x00fa";
+  "0x3821" -> "0x00c0";
+  "0x3821" -> "0x00fb";
+  "0x3821" -> "0x0101";
+  "0x3821...pre" -> "0x3821";
+  "GM" -> "0x3020";
+}

@@ -1,0 +1,43 @@
+digraph
+{
+  node [shape="box"];
+  "0x0068" [label="Packet \N: delete character"];
+  "0x0068...post" [label="5 more", style="dashed"];
+  "0x0105" [label="Packet \N: party left notify", style="filled"];
+  "0x2730" [label="Packet \N: account deleted notify"];
+  "0x2730...post" [label="4 more", style="dashed"];
+  "0x2730...pre" [label="1 more", style="dashed"];
+  "0x3024" [label="Packet \N: party leave"];
+  "0x3024...post" [label="1 more", style="dashed"];
+  "0x3024...pre" [label="3 more", style="dashed"];
+  "0x3028" [label="Packet \N: party check conflict"];
+  "0x3028...post" [label="1 more", style="dashed"];
+  "0x3028...pre" [label="7 more", style="dashed"];
+  "0x3824" [label="Packet \N: party leave notify"];
+  "0x3824...post" [label="1 more", style="dashed"];
+  "0x3826" [label="Packet \N: party broken notify"];
+  "0x3826...post" [label="1 more", style="dashed"];
+  "0x3826...pre" [label="1 more", style="dashed"];
+  "PRETTY";
+  "0x0068" -> "0x0068...post";
+  "0x0068" -> "0x3824";
+  "0x0068" -> "0x3826";
+  "0x0105" -> "PRETTY";
+  "0x2730" -> "0x2730...post";
+  "0x2730" -> "0x3824";
+  "0x2730" -> "0x3826";
+  "0x2730...pre" -> "0x2730";
+  "0x3024" -> "0x3024...post";
+  "0x3024" -> "0x3824";
+  "0x3024" -> "0x3826";
+  "0x3024...pre" -> "0x3024";
+  "0x3028" -> "0x3028...post";
+  "0x3028" -> "0x3824";
+  "0x3028" -> "0x3826";
+  "0x3028...pre" -> "0x3028";
+  "0x3824" -> "0x0105";
+  "0x3824" -> "0x3824...post";
+  "0x3826" -> "0x0105";
+  "0x3826" -> "0x3826...post";
+  "0x3826...pre" -> "0x3826";
+}

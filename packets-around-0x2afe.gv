@@ -1,0 +1,42 @@
+digraph
+{
+  node [shape="box"];
+  "0x0068" [label="Packet \N: delete character"];
+  "0x0068...post" [label="6 more", style="dashed"];
+  "0x0071" [label="Packet \N: select character success"];
+  "0x0071...pre" [label="1 more", style="dashed"];
+  "0x0072" [label="Packet \N: connect map"];
+  "0x0081" [label="Packet \N: connect foo error"];
+  "0x0081...post" [label="1 more", style="dashed"];
+  "0x0081...pre" [label="9 more", style="dashed"];
+  "0x0092" [label="Packet \N: change map server notify"];
+  "0x0092...post" [label="1 more", style="dashed"];
+  "0x0092...pre" [label="1 more", style="dashed"];
+  "0x2730" [label="Packet \N: account deleted notify"];
+  "0x2730...post" [label="5 more", style="dashed"];
+  "0x2afc" [label="Packet \N: character auth"];
+  "0x2afc...post" [label="1 more", style="dashed"];
+  "0x2afe" [label="Packet \N: character auth error", style="filled"];
+  "0x7932" [label="Packet \N: account delete"];
+  "0x7932...post" [label="1 more", style="dashed"];
+  "0x7932...pre" [label="1 more", style="dashed"];
+  "0x0068" -> "0x0068...post";
+  "0x0068" -> "0x2afe";
+  "0x0071" -> "0x0072";
+  "0x0071...pre" -> "0x0071";
+  "0x0072" -> "0x0081";
+  "0x0072" -> "0x2afc";
+  "0x0081" -> "0x0081...post";
+  "0x0081...pre" -> "0x0081";
+  "0x0092" -> "0x0072";
+  "0x0092" -> "0x0092...post";
+  "0x0092...pre" -> "0x0092";
+  "0x2730" -> "0x2730...post";
+  "0x2730" -> "0x2afe";
+  "0x2afc" -> "0x2afc...post";
+  "0x2afc" -> "0x2afe";
+  "0x2afe" -> "0x0081";
+  "0x7932" -> "0x2730";
+  "0x7932" -> "0x7932...post";
+  "0x7932...pre" -> "0x7932";
+}

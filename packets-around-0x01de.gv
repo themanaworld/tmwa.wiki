@@ -1,0 +1,19 @@
+digraph
+{
+  node [shape="box"];
+  "0x0089";
+  "0x01de" [label="Packet \N: deal skill damage", style="filled"];
+  "FINISH";
+  "GM";
+  "MAGIC";
+  "PRETTY";
+  "SCRIPT";
+  "TIMER";
+  "0x0089" -> "0x01de" [style="dashed", weight="0"];
+  "0x01de" -> "PRETTY";
+  "FINISH" -> "0x01de";
+  "GM" -> "0x01de";
+  "MAGIC" -> "0x01de";
+  "SCRIPT" -> "0x01de";
+  "TIMER" -> "0x01de";
+}

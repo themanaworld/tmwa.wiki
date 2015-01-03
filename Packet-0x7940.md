@@ -1,3 +1,10 @@
-Packet 0x7940: "change email request"
+Packet 0x7940: "change email"
 
-UNDOCUMENTED
+pre:  ADMIN
+
+post: [[Packet 0x7941]]
+
+Modify e-mail request.
+
+
+![](packets-around-0x7940.png)

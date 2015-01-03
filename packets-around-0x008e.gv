@@ -1,0 +1,15 @@
+digraph
+{
+  node [shape="box"];
+  "0x008c" [label="Packet \N: global chat"];
+  "0x008c...post" [label="3 more", style="dashed"];
+  "0x008c...pre" [label="1 more", style="dashed"];
+  "0x008e" [label="Packet \N: global chat result", style="filled"];
+  "OTHER";
+  "PRETTY";
+  "0x008c" -> "0x008c...post";
+  "0x008c" -> "0x008e";
+  "0x008c...pre" -> "0x008c";
+  "0x008e" -> "PRETTY";
+  "OTHER" -> "0x008e";
+}

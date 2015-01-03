@@ -1,0 +1,17 @@
+digraph
+{
+  node [shape="box"];
+  "0x2730" [label="Packet \N: account deleted notify"];
+  "0x2730...post" [label="5 more", style="dashed"];
+  "0x2b13" [label="Packet \N: account delete notify", style="filled"];
+  "0x7932" [label="Packet \N: account delete"];
+  "0x7932...post" [label="1 more", style="dashed"];
+  "0x7932...pre" [label="1 more", style="dashed"];
+  "IDLE";
+  "0x2730" -> "0x2730...post";
+  "0x2730" -> "0x2b13";
+  "0x2b13" -> "IDLE";
+  "0x7932" -> "0x2730";
+  "0x7932" -> "0x7932...post";
+  "0x7932...pre" -> "0x7932";
+}

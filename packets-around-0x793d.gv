@@ -1,0 +1,13 @@
+digraph
+{
+  node [shape="box"];
+  "0x793c" [label="Packet \N: change sex"];
+  "0x793c...post" [label="1 more", style="dashed"];
+  "0x793c...pre" [label="1 more", style="dashed"];
+  "0x793d" [label="Packet \N: change sex result", style="filled"];
+  "IDLE";
+  "0x793c" -> "0x793c...post";
+  "0x793c" -> "0x793d";
+  "0x793c...pre" -> "0x793c";
+  "0x793d" -> "IDLE";
+}

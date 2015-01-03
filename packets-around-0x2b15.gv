@@ -1,0 +1,39 @@
+digraph
+{
+  node [shape="box"];
+  "0x2710" [label="Packet \N: server connect char"];
+  "0x2710...post" [label="1 more", style="dashed"];
+  "0x2710...pre" [label="1 more", style="dashed"];
+  "0x2720" [label="Packet \N: become gm account"];
+  "0x2720...post" [label="1 more", style="dashed"];
+  "0x2720...pre" [label="1 more", style="dashed"];
+  "0x2732" [label="Packet \N: gm account list notify"];
+  "0x2732...pre" [label="1 more", style="dashed"];
+  "0x2af8" [label="Packet \N: server connect map"];
+  "0x2af8...post" [label="1 more", style="dashed"];
+  "0x2af8...pre" [label="1 more", style="dashed"];
+  "0x2b15" [label="Packet \N: gm account list notify", style="filled"];
+  "0x793e" [label="Packet \N: adjust gm level"];
+  "0x793e...post" [label="1 more", style="dashed"];
+  "0x793e...pre" [label="1 more", style="dashed"];
+  "0x7955" [label="Packet \N: reload gm"];
+  "0x7955...pre" [label="1 more", style="dashed"];
+  "IDLE";
+  "0x2710" -> "0x2710...post";
+  "0x2710" -> "0x2732";
+  "0x2710...pre" -> "0x2710";
+  "0x2720" -> "0x2720...post";
+  "0x2720" -> "0x2732";
+  "0x2720...pre" -> "0x2720";
+  "0x2732" -> "0x2b15";
+  "0x2732...pre" -> "0x2732";
+  "0x2af8" -> "0x2af8...post";
+  "0x2af8" -> "0x2b15";
+  "0x2af8...pre" -> "0x2af8";
+  "0x2b15" -> "IDLE";
+  "0x793e" -> "0x2732";
+  "0x793e" -> "0x793e...post";
+  "0x793e...pre" -> "0x793e";
+  "0x7955" -> "0x2732";
+  "0x7955...pre" -> "0x7955";
+}

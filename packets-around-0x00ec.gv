@@ -1,0 +1,13 @@
+digraph
+{
+  node [shape="box"];
+  "0x00eb" [label="Packet \N: trade lock"];
+  "0x00eb...post" [label="1 more", style="dashed"];
+  "0x00eb...pre" [label="1 more", style="dashed"];
+  "0x00ec" [label="Packet \N: trade lock notify", style="filled"];
+  "PRETTY";
+  "0x00eb" -> "0x00eb...post";
+  "0x00eb" -> "0x00ec";
+  "0x00eb...pre" -> "0x00eb";
+  "0x00ec" -> "PRETTY";
+}

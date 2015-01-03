@@ -1,0 +1,29 @@
+digraph
+{
+  node [shape="box"];
+  "0x0089" [label="Packet \N: player action"];
+  "0x0089...post" [label="4 more", style="dashed"];
+  "0x0089...pre" [label="1 more", style="dashed"];
+  "0x008a" [label="Packet \N: being action notify", style="filled"];
+  "0x009f" [label="Packet \N: item pickup"];
+  "0x009f...post" [label="6 more", style="dashed"];
+  "0x009f...pre" [label="1 more", style="dashed"];
+  "FINISH";
+  "GM";
+  "MAGIC";
+  "PRETTY";
+  "SCRIPT";
+  "TIMER";
+  "0x0089" -> "0x0089...post";
+  "0x0089" -> "0x008a";
+  "0x0089...pre" -> "0x0089";
+  "0x008a" -> "PRETTY";
+  "0x009f" -> "0x008a";
+  "0x009f" -> "0x009f...post";
+  "0x009f...pre" -> "0x009f";
+  "FINISH" -> "0x008a";
+  "GM" -> "0x008a";
+  "MAGIC" -> "0x008a";
+  "SCRIPT" -> "0x008a";
+  "TIMER" -> "0x008a";
+}

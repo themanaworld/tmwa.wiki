@@ -1,0 +1,25 @@
+digraph
+{
+  node [shape="box"];
+  "0x0089";
+  "0x009e" [label="Packet \N: item dropped notify", style="filled"];
+  "0x00a2" [label="Packet \N: drop item"];
+  "0x00a2...post" [label="4 more", style="dashed"];
+  "0x00a2...pre" [label="1 more", style="dashed"];
+  "FINISH";
+  "GM";
+  "MAGIC";
+  "PRETTY";
+  "SCRIPT";
+  "TIMER";
+  "0x0089" -> "0x009e" [style="dashed", weight="0"];
+  "0x009e" -> "PRETTY";
+  "0x00a2" -> "0x009e";
+  "0x00a2" -> "0x00a2...post";
+  "0x00a2...pre" -> "0x00a2";
+  "FINISH" -> "0x009e";
+  "GM" -> "0x009e";
+  "MAGIC" -> "0x009e";
+  "SCRIPT" -> "0x009e";
+  "TIMER" -> "0x009e";
+}

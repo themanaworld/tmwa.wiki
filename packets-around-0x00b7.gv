@@ -1,0 +1,11 @@
+digraph
+{
+  node [shape="box"];
+  "0x00b7" [label="Packet \N: (reverse) script menu", style="filled"];
+  "0x00b8" [label="Packet \N: (reverse) script menu result"];
+  "0x00b8...post" [label="2 more", style="dashed"];
+  "SCRIPT";
+  "0x00b7" -> "0x00b8";
+  "0x00b8" -> "0x00b8...post";
+  "SCRIPT" -> "0x00b7";
+}

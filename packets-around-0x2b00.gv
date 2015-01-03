@@ -1,0 +1,9 @@
+digraph
+{
+  node [shape="box"];
+  "0x2b00" [label="Packet \N: total users", style="filled"];
+  "IDLE";
+  "TIMER";
+  "0x2b00" -> "IDLE";
+  "TIMER" -> "0x2b00";
+}

@@ -1,0 +1,9 @@
+digraph
+{
+  node [shape="box"];
+  "0x0107" [label="Packet \N: party xy notify", style="filled"];
+  "PRETTY";
+  "TIMER";
+  "0x0107" -> "PRETTY";
+  "TIMER" -> "0x0107";
+}

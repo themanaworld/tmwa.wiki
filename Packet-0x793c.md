@@ -1,3 +1,10 @@
-Packet 0x793c: "change sex request"
+Packet 0x793c: "change sex"
 
-UNDOCUMENTED
+pre:  ADMIN
+
+post: [[Packet 0x2723]], [[Packet 0x793d]]
+
+Modify sex request.
+
+
+![](packets-around-0x793c.png)

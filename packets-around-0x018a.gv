@@ -1,0 +1,13 @@
+digraph
+{
+  node [shape="box"];
+  "0x018a" [label="Packet \N: client quit", style="filled"];
+  "0x018b" [label="Packet \N: client quit result"];
+  "0x018b...post" [label="1 more", style="dashed"];
+  "0x018b...pre" [label="2 more", style="dashed"];
+  "NOTHING";
+  "0x018a" -> "0x018b";
+  "0x018b" -> "0x018b...post";
+  "0x018b...pre" -> "0x018b";
+  "NOTHING" -> "0x018a";
+}

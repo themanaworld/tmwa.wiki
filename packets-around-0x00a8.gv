@@ -1,0 +1,13 @@
+digraph
+{
+  node [shape="box"];
+  "0x00a7" [label="Packet \N: use item"];
+  "0x00a7...post" [label="7 more", style="dashed"];
+  "0x00a7...pre" [label="1 more", style="dashed"];
+  "0x00a8" [label="Packet \N: use item result", style="filled"];
+  "PRETTY";
+  "0x00a7" -> "0x00a7...post";
+  "0x00a7" -> "0x00a8";
+  "0x00a7...pre" -> "0x00a7";
+  "0x00a8" -> "PRETTY";
+}

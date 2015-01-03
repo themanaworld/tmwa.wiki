@@ -1,0 +1,27 @@
+digraph
+{
+  node [shape="box"];
+  "0x0090" [label="Packet \N: npc click"];
+  "0x0090...post" [label="4 more", style="dashed"];
+  "0x0090...pre" [label="1 more", style="dashed"];
+  "0x00c4" [label="Packet \N: npc click result shop"];
+  "0x00c4...pre" [label="2 more", style="dashed"];
+  "0x00c5" [label="Packet \N: npc shop buy/sell select"];
+  "0x00c5...post" [label="1 more", style="dashed"];
+  "0x00c6" [label="Packet \N: npc shop buy select result"];
+  "0x00c8" [label="Packet \N: npc shop buy"];
+  "0x00c8...post" [label="3 more", style="dashed"];
+  "0x00ca" [label="Packet \N: npc shop buy result", style="filled"];
+  "PRETTY";
+  "0x0090" -> "0x0090...post";
+  "0x0090" -> "0x00c4";
+  "0x0090...pre" -> "0x0090";
+  "0x00c4" -> "0x00c5";
+  "0x00c4...pre" -> "0x00c4";
+  "0x00c5" -> "0x00c5...post";
+  "0x00c5" -> "0x00c6";
+  "0x00c6" -> "0x00c8";
+  "0x00c8" -> "0x00c8...post";
+  "0x00c8" -> "0x00ca";
+  "0x00ca" -> "PRETTY";
+}

@@ -1,3 +1,10 @@
-Packet 0x00bc: "player stat update 4"
+Packet 0x00bc: "stat increase result"
 
-UNDOCUMENTED
+pre:  SCRIPT, [[Packet 0x00bb]]
+
+post: PRETTY
+
+Spent stat points?
+
+
+![](packets-around-0x00bc.png)

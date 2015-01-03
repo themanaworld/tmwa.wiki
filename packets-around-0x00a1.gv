@@ -1,0 +1,29 @@
+digraph
+{
+  node [shape="box"];
+  "0x0085";
+  "0x0089";
+  "0x009f" [label="Packet \N: item pickup"];
+  "0x009f...post" [label="6 more", style="dashed"];
+  "0x009f...pre" [label="1 more", style="dashed"];
+  "0x00a1" [label="Packet \N: flooritem delete notify", style="filled"];
+  "0x00a2";
+  "FINISH";
+  "GM";
+  "MAGIC";
+  "PRETTY";
+  "SCRIPT";
+  "TIMER";
+  "0x0085" -> "0x00a1" [style="dashed", weight="0"];
+  "0x0089" -> "0x00a1" [style="dashed", weight="0"];
+  "0x009f" -> "0x009f...post";
+  "0x009f" -> "0x00a1";
+  "0x009f...pre" -> "0x009f";
+  "0x00a1" -> "PRETTY";
+  "0x00a2" -> "0x00a1" [style="dashed", weight="0"];
+  "FINISH" -> "0x00a1";
+  "GM" -> "0x00a1";
+  "MAGIC" -> "0x00a1";
+  "SCRIPT" -> "0x00a1";
+  "TIMER" -> "0x00a1";
+}

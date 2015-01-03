@@ -1,3 +1,10 @@
-Packet 0x009c: "being changed direction"
+Packet 0x009c: "face direction notify"
 
-UNDOCUMENTED
+pre:  [[Packet 0x009b]]
+
+post: PRETTY
+
+Somebody looked in a different direction, without moving.
+
+
+![](packets-around-0x009c.png)

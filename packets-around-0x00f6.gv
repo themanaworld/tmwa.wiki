@@ -1,0 +1,13 @@
+digraph
+{
+  node [shape="box"];
+  "0x00f5" [label="Packet \N: storage take"];
+  "0x00f5...post" [label="3 more", style="dashed"];
+  "0x00f5...pre" [label="1 more", style="dashed"];
+  "0x00f6" [label="Packet \N: storage removed notify", style="filled"];
+  "PRETTY";
+  "0x00f5" -> "0x00f5...post";
+  "0x00f5" -> "0x00f6";
+  "0x00f5...pre" -> "0x00f5";
+  "0x00f6" -> "PRETTY";
+}

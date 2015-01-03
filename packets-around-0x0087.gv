@@ -1,0 +1,15 @@
+digraph
+{
+  node [shape="box"];
+  "0x0085" [label="Packet \N: walk"];
+  "0x0085...post" [label="3 more", style="dashed"];
+  "0x0085...pre" [label="1 more", style="dashed"];
+  "0x0087" [label="Packet \N: walk success", style="filled"];
+  "0x0089";
+  "IDLE";
+  "0x0085" -> "0x0085...post";
+  "0x0085" -> "0x0087";
+  "0x0085...pre" -> "0x0085";
+  "0x0087" -> "IDLE";
+  "0x0089" -> "0x0087" [style="dashed", weight="0"];
+}

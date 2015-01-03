@@ -1,0 +1,13 @@
+digraph
+{
+  node [shape="box"];
+  "0x00ef" [label="Packet \N: trade commit"];
+  "0x00ef...post" [label="3 more", style="dashed"];
+  "0x00ef...pre" [label="1 more", style="dashed"];
+  "0x00f0" [label="Packet \N: trade complete notify", style="filled"];
+  "PRETTY";
+  "0x00ef" -> "0x00ef...post";
+  "0x00ef" -> "0x00f0";
+  "0x00ef...pre" -> "0x00ef";
+  "0x00f0" -> "PRETTY";
+}

@@ -1,0 +1,25 @@
+digraph
+{
+  node [shape="box"];
+  "0x0068" [label="Packet \N: delete character"];
+  "0x0068...post" [label="6 more", style="dashed"];
+  "0x2730" [label="Packet \N: account deleted notify"];
+  "0x2730...post" [label="5 more", style="dashed"];
+  "0x2b12" [label="Packet \N: divorce notify", style="filled"];
+  "0x2b16" [label="Packet \N: divorce"];
+  "0x2b16...pre" [label="1 more", style="dashed"];
+  "0x7932" [label="Packet \N: account delete"];
+  "0x7932...post" [label="1 more", style="dashed"];
+  "0x7932...pre" [label="1 more", style="dashed"];
+  "IDLE";
+  "0x0068" -> "0x0068...post";
+  "0x0068" -> "0x2b12";
+  "0x2730" -> "0x2730...post";
+  "0x2730" -> "0x2b12";
+  "0x2b12" -> "IDLE";
+  "0x2b16" -> "0x2b12";
+  "0x2b16...pre" -> "0x2b16";
+  "0x7932" -> "0x2730";
+  "0x7932" -> "0x7932...post";
+  "0x7932...pre" -> "0x7932";
+}

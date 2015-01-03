@@ -1,0 +1,17 @@
+digraph
+{
+  node [shape="box"];
+  "0x2732" [label="Packet \N: gm account list notify"];
+  "0x2732...pre" [label="4 more", style="dashed"];
+  "0x2b15" [label="Packet \N: gm account list notify"];
+  "0x2b15...post" [label="1 more", style="dashed"];
+  "0x2b15...pre" [label="1 more", style="dashed"];
+  "0x7955" [label="Packet \N: reload gm", style="filled"];
+  "ADMIN";
+  "0x2732" -> "0x2b15";
+  "0x2732...pre" -> "0x2732";
+  "0x2b15" -> "0x2b15...post";
+  "0x2b15...pre" -> "0x2b15";
+  "0x7955" -> "0x2732";
+  "ADMIN" -> "0x7955";
+}

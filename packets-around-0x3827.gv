@@ -1,0 +1,23 @@
+digraph
+{
+  node [shape="box"];
+  "0x00c0" [label="Packet \N: emote notify"];
+  "0x00c0...post" [label="1 more", style="dashed"];
+  "0x00c0...pre" [label="13 more", style="dashed"];
+  "0x0108" [label="Packet \N: party message"];
+  "0x0108...post" [label="2 more", style="dashed"];
+  "0x0108...pre" [label="1 more", style="dashed"];
+  "0x0109" [label="Packet \N: party message notify"];
+  "0x0109...post" [label="1 more", style="dashed"];
+  "0x3027" [label="Packet \N: party message remote begin"];
+  "0x3827" [label="Packet \N: party message remote forward", style="filled"];
+  "0x00c0" -> "0x00c0...post";
+  "0x00c0...pre" -> "0x00c0";
+  "0x0108" -> "0x0108...post";
+  "0x0108" -> "0x3027";
+  "0x0108...pre" -> "0x0108";
+  "0x0109" -> "0x0109...post";
+  "0x3027" -> "0x3827";
+  "0x3827" -> "0x00c0";
+  "0x3827" -> "0x0109";
+}

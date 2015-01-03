@@ -1,0 +1,8 @@
+digraph
+{
+  node [shape="box"];
+  "0x8000" [label="Packet \N: special hold notify", style="filled"];
+  "OTHER";
+  "0x8000" -> "OTHER";
+  "OTHER" -> "0x8000";
+}

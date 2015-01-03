@@ -1,0 +1,21 @@
+digraph
+{
+  node [shape="box"];
+  "0x2af8" [label="Packet \N: server connect map", style="filled"];
+  "0x2af9" [label="Packet \N: server connect map result"];
+  "0x2af9...post" [label="2 more", style="dashed"];
+  "0x2afa" [label="Packet \N: map list"];
+  "0x2afa...post" [label="2 more", style="dashed"];
+  "0x2b15" [label="Packet \N: gm account list notify"];
+  "0x2b15...post" [label="1 more", style="dashed"];
+  "0x2b15...pre" [label="1 more", style="dashed"];
+  "TIMER";
+  "0x2af8" -> "0x2af9";
+  "0x2af8" -> "0x2b15";
+  "0x2af9" -> "0x2af9...post";
+  "0x2af9" -> "0x2afa";
+  "0x2afa" -> "0x2afa...post";
+  "0x2b15" -> "0x2b15...post";
+  "0x2b15...pre" -> "0x2b15";
+  "TIMER" -> "0x2af8";
+}

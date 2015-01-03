@@ -1,3 +1,10 @@
-Packet 0x3811: "save storage ack"
+Packet 0x3811: "save storage result"
 
-UNDOCUMENTED
+pre:  [[Packet 0x3011]]
+
+post: IDLE
+
+Acknowledgement of saved storage.
+
+
+![](packets-around-0x3811.png)

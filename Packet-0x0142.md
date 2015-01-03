@@ -1,3 +1,10 @@
-Packet 0x0142: "npc integer input"
+Packet 0x0142: "(reverse) script input integer"
 
-UNDOCUMENTED
+pre:  SCRIPT
+
+post: [[Packet 0x0143]]
+
+Npc wants an integer.
+
+
+![](packets-around-0x0142.png)

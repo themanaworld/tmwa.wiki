@@ -1,0 +1,11 @@
+digraph
+{
+  node [shape="box"];
+  "0x7942" [label="Packet \N: change memo", style="filled"];
+  "0x7943" [label="Packet \N: change memo result"];
+  "0x7943...post" [label="1 more", style="dashed"];
+  "ADMIN";
+  "0x7942" -> "0x7943";
+  "0x7943" -> "0x7943...post";
+  "ADMIN" -> "0x7942";
+}

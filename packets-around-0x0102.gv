@@ -1,0 +1,25 @@
+digraph
+{
+  node [shape="box"];
+  "0x00c0" [label="Packet \N: emote notify"];
+  "0x00c0...post" [label="1 more", style="dashed"];
+  "0x00c0...pre" [label="13 more", style="dashed"];
+  "0x0101" [label="Packet \N: party option notify"];
+  "0x0101...post" [label="1 more", style="dashed"];
+  "0x0101...pre" [label="7 more", style="dashed"];
+  "0x0102" [label="Packet \N: party option", style="filled"];
+  "0x3023" [label="Packet \N: party change option"];
+  "0x3823" [label="Packet \N: party change option notify"];
+  "0x3823...pre" [label="2 more", style="dashed"];
+  "HUMAN";
+  "0x00c0" -> "0x00c0...post";
+  "0x00c0...pre" -> "0x00c0";
+  "0x0101" -> "0x0101...post";
+  "0x0101...pre" -> "0x0101";
+  "0x0102" -> "0x3023";
+  "0x3023" -> "0x3823";
+  "0x3823" -> "0x00c0";
+  "0x3823" -> "0x0101";
+  "0x3823...pre" -> "0x3823";
+  "HUMAN" -> "0x0102";
+}

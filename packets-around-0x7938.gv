@@ -1,0 +1,11 @@
+digraph
+{
+  node [shape="box"];
+  "0x7938" [label="Packet \N: server list", style="filled"];
+  "0x7939" [label="Packet \N: server list result"];
+  "0x7939...post" [label="1 more", style="dashed"];
+  "ADMIN";
+  "0x7938" -> "0x7939";
+  "0x7939" -> "0x7939...post";
+  "ADMIN" -> "0x7938";
+}

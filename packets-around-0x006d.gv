@@ -1,0 +1,11 @@
+digraph
+{
+  node [shape="box"];
+  "0x0067" [label="Packet \N: create character"];
+  "0x0067...post" [label="1 more", style="dashed"];
+  "0x006d" [label="Packet \N: create character success", style="filled"];
+  "PRETTY";
+  "0x0067" -> "0x0067...post";
+  "0x0067" -> "0x006d";
+  "0x006d" -> "PRETTY";
+}

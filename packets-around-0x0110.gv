@@ -1,0 +1,43 @@
+digraph
+{
+  node [shape="box"];
+  "0x0089" [label="Packet \N: player action"];
+  "0x0089...post" [label="4 more", style="dashed"];
+  "0x0089...pre" [label="1 more", style="dashed"];
+  "0x00bf" [label="Packet \N: emote"];
+  "0x00bf...post" [label="1 more", style="dashed"];
+  "0x00bf...pre" [label="2 more", style="dashed"];
+  "0x00e4" [label="Packet \N: trade please"];
+  "0x00e4...post" [label="3 more", style="dashed"];
+  "0x00e4...pre" [label="1 more", style="dashed"];
+  "0x00f9" [label="Packet \N: party create"];
+  "0x00f9...post" [label="2 more", style="dashed"];
+  "0x00f9...pre" [label="1 more", style="dashed"];
+  "0x00fc" [label="Packet \N: party invite"];
+  "0x00fc...post" [label="1 more", style="dashed"];
+  "0x00fc...pre" [label="1 more", style="dashed"];
+  "0x00fe" [label="Packet \N: (reverse) party invitation"];
+  "0x00ff" [label="Packet \N: (reverse) party invitation result"];
+  "0x00ff...post" [label="2 more", style="dashed"];
+  "0x0110" [label="Packet \N: skill failed", style="filled"];
+  "PRETTY";
+  "0x0089" -> "0x0089...post";
+  "0x0089" -> "0x0110";
+  "0x0089...pre" -> "0x0089";
+  "0x00bf" -> "0x00bf...post";
+  "0x00bf" -> "0x0110";
+  "0x00bf...pre" -> "0x00bf";
+  "0x00e4" -> "0x00e4...post";
+  "0x00e4" -> "0x0110";
+  "0x00e4...pre" -> "0x00e4";
+  "0x00f9" -> "0x00f9...post";
+  "0x00f9" -> "0x0110";
+  "0x00f9...pre" -> "0x00f9";
+  "0x00fc" -> "0x00fc...post";
+  "0x00fc" -> "0x00fe";
+  "0x00fc...pre" -> "0x00fc";
+  "0x00fe" -> "0x00ff";
+  "0x00ff" -> "0x00ff...post";
+  "0x00ff" -> "0x0110";
+  "0x0110" -> "PRETTY";
+}

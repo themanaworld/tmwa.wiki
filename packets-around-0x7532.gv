@@ -1,0 +1,9 @@
+digraph
+{
+  node [shape="box"];
+  "0x7532" [label="Packet \N: disconnect", style="filled"];
+  "FINISH";
+  "HUMAN";
+  "0x7532" -> "FINISH";
+  "HUMAN" -> "0x7532";
+}

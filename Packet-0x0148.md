@@ -1,3 +1,10 @@
-Packet 0x0148: "being resurrected"
+Packet 0x0148: "being resurrected notify"
 
-UNDOCUMENTED
+pre:  GM
+
+post: PRETTY
+
+It's alive!
+
+
+![](packets-around-0x0148.png)

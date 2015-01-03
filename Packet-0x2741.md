@@ -1,3 +1,10 @@
-Packet 0x2741: "change password reply"
+Packet 0x2741: "change password result"
 
-UNDOCUMENTED
+pre:  [[Packet 0x2740]]
+
+post: [[Packet 0x0062]]
+
+Password changed or not.
+
+
+![](packets-around-0x2741.png)

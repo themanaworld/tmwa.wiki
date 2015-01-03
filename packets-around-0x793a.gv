@@ -1,0 +1,11 @@
+digraph
+{
+  node [shape="box"];
+  "0x793a" [label="Packet \N: password check", style="filled"];
+  "0x793b" [label="Packet \N: password check result"];
+  "0x793b...post" [label="1 more", style="dashed"];
+  "ADMIN";
+  "0x793a" -> "0x793b";
+  "0x793b" -> "0x793b...post";
+  "ADMIN" -> "0x793a";
+}

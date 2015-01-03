@@ -1,0 +1,25 @@
+digraph
+{
+  node [shape="box"];
+  "0x008c";
+  "0x0096";
+  "0x0097" [label="Packet \N: receive whisper"];
+  "0x0097...post" [label="1 more", style="dashed"];
+  "0x0097...pre" [label="2 more", style="dashed"];
+  "0x0108" [label="Packet \N: party message"];
+  "0x0108...post" [label="2 more", style="dashed"];
+  "0x0108...pre" [label="1 more", style="dashed"];
+  "0x3003" [label="Packet \N: wgm remote begin", style="filled"];
+  "0x3803" [label="Packet \N: wgm remote forward"];
+  "GM";
+  "0x008c" -> "0x3003" [style="dashed", weight="0"];
+  "0x0096" -> "0x3003" [style="dashed", weight="0"];
+  "0x0097" -> "0x0097...post";
+  "0x0097...pre" -> "0x0097";
+  "0x0108" -> "0x0108...post";
+  "0x0108" -> "0x3003";
+  "0x0108...pre" -> "0x0108";
+  "0x3003" -> "0x3803";
+  "0x3803" -> "0x0097";
+  "GM" -> "0x3003";
+}

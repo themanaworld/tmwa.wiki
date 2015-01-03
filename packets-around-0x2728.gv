@@ -1,0 +1,17 @@
+digraph
+{
+  node [shape="box"];
+  "0x2728" [label="Packet \N: update account reg2", style="filled"];
+  "0x2729" [label="Packet \N: update account reg2 notify"];
+  "0x2729...pre" [label="1 more", style="dashed"];
+  "0x2b10" [label="Packet \N: account reg2"];
+  "0x2b10...pre" [label="1 more", style="dashed"];
+  "0x2b11" [label="Packet \N: account reg2 notify"];
+  "0x2b11...post" [label="1 more", style="dashed"];
+  "0x2728" -> "0x2729";
+  "0x2729" -> "0x2b11";
+  "0x2729...pre" -> "0x2729";
+  "0x2b10" -> "0x2728";
+  "0x2b10...pre" -> "0x2b10";
+  "0x2b11" -> "0x2b11...post";
+}

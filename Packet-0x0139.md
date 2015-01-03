@@ -1,3 +1,10 @@
-Packet 0x0139: "move player to within attack range"
+Packet 0x0139: "player move attack range notify"
 
-UNDOCUMENTED
+pre:  [[Packet 0x0089]]
+
+post: PRETTY
+
+You are moving to enter attack range.
+
+
+![](packets-around-0x0139.png)

@@ -1,0 +1,40 @@
+digraph
+{
+  node [shape="box"];
+  "0x0065" [label="Packet \N: connect char"];
+  "0x0065...post" [label="2 more", style="dashed"];
+  "0x0066";
+  "0x0067";
+  "0x0068";
+  "0x0069" [label="Packet \N: account login success"];
+  "0x0069...pre" [label="1 more", style="dashed"];
+  "0x006b" [label="Packet \N: connect char success", style="filled"];
+  "0x0092" [label="Packet \N: change map server notify"];
+  "0x0092...post" [label="1 more", style="dashed"];
+  "0x0092...pre" [label="1 more", style="dashed"];
+  "0x00b3" [label="Packet \N: character switch success"];
+  "0x00b3...pre" [label="1 more", style="dashed"];
+  "0x2712" [label="Packet \N: account auth"];
+  "0x2712...post" [label="1 more", style="dashed"];
+  "0x2713" [label="Packet \N: account auth result"];
+  "0x2713...post" [label="1 more", style="dashed"];
+  "PRETTY";
+  "0x0065" -> "0x0065...post";
+  "0x0065" -> "0x006b";
+  "0x0065" -> "0x2712";
+  "0x0069" -> "0x0065";
+  "0x0069...pre" -> "0x0069";
+  "0x006b" -> "0x0066" [style="dashed", weight="0"];
+  "0x006b" -> "0x0067" [style="dashed", weight="0"];
+  "0x006b" -> "0x0068" [style="dashed", weight="0"];
+  "0x006b" -> "PRETTY";
+  "0x0092" -> "0x0065";
+  "0x0092" -> "0x0092...post";
+  "0x0092...pre" -> "0x0092";
+  "0x00b3" -> "0x0065";
+  "0x00b3...pre" -> "0x00b3";
+  "0x2712" -> "0x2712...post";
+  "0x2712" -> "0x2713";
+  "0x2713" -> "0x006b";
+  "0x2713" -> "0x2713...post";
+}

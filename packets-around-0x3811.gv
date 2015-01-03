@@ -1,0 +1,33 @@
+digraph
+{
+  node [shape="box"];
+  "0x00f7" [label="Packet \N: storage close"];
+  "0x00f7...post" [label="4 more", style="dashed"];
+  "0x00f7...pre" [label="1 more", style="dashed"];
+  "0x2723" [label="Packet \N: changesex result/notify"];
+  "0x2727" [label="Packet \N: change sex"];
+  "0x2727...pre" [label="1 more", style="dashed"];
+  "0x2b0d" [label="Packet \N: sex changed notify"];
+  "0x2b0d...post" [label="3 more", style="dashed"];
+  "0x3011" [label="Packet \N: save storage"];
+  "0x3011...pre" [label="5 more", style="dashed"];
+  "0x3811" [label="Packet \N: save storage result", style="filled"];
+  "0x793c" [label="Packet \N: change sex"];
+  "0x793c...post" [label="1 more", style="dashed"];
+  "0x793c...pre" [label="1 more", style="dashed"];
+  "IDLE";
+  "0x00f7" -> "0x00f7...post";
+  "0x00f7" -> "0x3011";
+  "0x00f7...pre" -> "0x00f7";
+  "0x2723" -> "0x2b0d";
+  "0x2727" -> "0x2723";
+  "0x2727...pre" -> "0x2727";
+  "0x2b0d" -> "0x2b0d...post";
+  "0x2b0d" -> "0x3011";
+  "0x3011" -> "0x3811";
+  "0x3011...pre" -> "0x3011";
+  "0x3811" -> "IDLE";
+  "0x793c" -> "0x2723";
+  "0x793c" -> "0x793c...post";
+  "0x793c...pre" -> "0x793c";
+}

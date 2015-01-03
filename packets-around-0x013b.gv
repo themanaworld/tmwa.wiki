@@ -1,0 +1,25 @@
+digraph
+{
+  node [shape="box"];
+  "0x0089";
+  "0x00a9" [label="Packet \N: equip item"];
+  "0x00a9...post" [label="6 more", style="dashed"];
+  "0x00a9...pre" [label="1 more", style="dashed"];
+  "0x013b" [label="Packet \N: player arrow fail notify", style="filled"];
+  "FINISH";
+  "GM";
+  "MAGIC";
+  "PRETTY";
+  "SCRIPT";
+  "TIMER";
+  "0x0089" -> "0x013b" [style="dashed", weight="0"];
+  "0x00a9" -> "0x00a9...post";
+  "0x00a9" -> "0x013b";
+  "0x00a9...pre" -> "0x00a9";
+  "0x013b" -> "PRETTY";
+  "FINISH" -> "0x013b";
+  "GM" -> "0x013b";
+  "MAGIC" -> "0x013b";
+  "SCRIPT" -> "0x013b";
+  "TIMER" -> "0x013b";
+}

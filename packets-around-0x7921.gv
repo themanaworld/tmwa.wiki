@@ -1,0 +1,12 @@
+digraph
+{
+  node [shape="box"];
+  "0x7920" [label="Packet \N: account list"];
+  "0x7920...pre" [label="1 more", style="dashed"];
+  "0x7921" [label="Packet \N: account list result", style="filled"];
+  "IDLE";
+  "0x7920" -> "0x7921";
+  "0x7920...pre" -> "0x7920";
+  "0x7921" -> "0x7920";
+  "0x7921" -> "IDLE";
+}

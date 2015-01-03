@@ -1,0 +1,32 @@
+digraph
+{
+  node [shape="box"];
+  "0x00f9" [label="Packet \N: party create", style="filled"];
+  "0x00fa" [label="Packet \N: party create result"];
+  "0x00fa...post" [label="1 more", style="dashed"];
+  "0x00fa...pre" [label="1 more", style="dashed"];
+  "0x0110" [label="Packet \N: skill failed"];
+  "0x0110...post" [label="1 more", style="dashed"];
+  "0x0110...pre" [label="4 more", style="dashed"];
+  "0x3020" [label="Packet \N: party create"];
+  "0x3020...pre" [label="1 more", style="dashed"];
+  "0x3820" [label="Packet \N: party create result"];
+  "0x3821" [label="Packet \N: party needinfo result"];
+  "0x3821...post" [label="3 more", style="dashed"];
+  "0x3821...pre" [label="6 more", style="dashed"];
+  "HUMAN";
+  "0x00f9" -> "0x00fa";
+  "0x00f9" -> "0x0110";
+  "0x00f9" -> "0x3020";
+  "0x00fa" -> "0x00fa...post";
+  "0x00fa...pre" -> "0x00fa";
+  "0x0110" -> "0x0110...post";
+  "0x0110...pre" -> "0x0110";
+  "0x3020" -> "0x3820";
+  "0x3020" -> "0x3821";
+  "0x3020...pre" -> "0x3020";
+  "0x3820" -> "0x00fa";
+  "0x3821" -> "0x3821...post";
+  "0x3821...pre" -> "0x3821";
+  "HUMAN" -> "0x00f9";
+}

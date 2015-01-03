@@ -1,0 +1,19 @@
+digraph
+{
+  node [shape="box"];
+  "0x01f0" [label="Packet \N: storage list notify", style="filled"];
+  "0x3010" [label="Packet \N: load storage"];
+  "0x3010...pre" [label="2 more", style="dashed"];
+  "0x3810" [label="Packet \N: load storage result"];
+  "0x3810...post" [label="2 more", style="dashed"];
+  "GM";
+  "PRETTY";
+  "SCRIPT";
+  "0x01f0" -> "PRETTY";
+  "0x3010" -> "0x3810";
+  "0x3010...pre" -> "0x3010";
+  "0x3810" -> "0x01f0";
+  "0x3810" -> "0x3810...post";
+  "GM" -> "0x01f0";
+  "SCRIPT" -> "0x01f0";
+}

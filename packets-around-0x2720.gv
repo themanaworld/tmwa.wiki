@@ -1,0 +1,26 @@
+digraph
+{
+  node [shape="box"];
+  "0x2720" [label="Packet \N: become gm account", style="filled"];
+  "0x2721" [label="Packet \N: become gm account reply"];
+  "0x2732" [label="Packet \N: gm account list notify"];
+  "0x2732...pre" [label="4 more", style="dashed"];
+  "0x2b0a" [label="Packet \N: become gm"];
+  "0x2b0a...pre" [label="1 more", style="dashed"];
+  "0x2b0b" [label="Packet \N: become gm result"];
+  "0x2b0b...post" [label="1 more", style="dashed"];
+  "0x2b15" [label="Packet \N: gm account list notify"];
+  "0x2b15...post" [label="1 more", style="dashed"];
+  "0x2b15...pre" [label="1 more", style="dashed"];
+  "0x2720" -> "0x2721";
+  "0x2720" -> "0x2732";
+  "0x2721" -> "0x2b0b";
+  "0x2732" -> "0x2b15";
+  "0x2732...pre" -> "0x2732";
+  "0x2b0a" -> "0x2720";
+  "0x2b0a" -> "0x2b0b";
+  "0x2b0a...pre" -> "0x2b0a";
+  "0x2b0b" -> "0x2b0b...post";
+  "0x2b15" -> "0x2b15...post";
+  "0x2b15...pre" -> "0x2b15";
+}

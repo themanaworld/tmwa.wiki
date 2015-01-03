@@ -1,0 +1,11 @@
+digraph
+{
+  node [shape="box"];
+  "0x0068" [label="Packet \N: delete character"];
+  "0x0068...post" [label="6 more", style="dashed"];
+  "0x0070" [label="Packet \N: delete character error", style="filled"];
+  "PRETTY";
+  "0x0068" -> "0x0068...post";
+  "0x0068" -> "0x0070";
+  "0x0070" -> "PRETTY";
+}

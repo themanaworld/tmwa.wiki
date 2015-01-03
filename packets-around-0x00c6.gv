@@ -1,0 +1,43 @@
+digraph
+{
+  node [shape="box"];
+  "0x0090" [label="Packet \N: npc click"];
+  "0x0090...post" [label="4 more", style="dashed"];
+  "0x0090...pre" [label="1 more", style="dashed"];
+  "0x00a0" [label="Packet \N: inventory add notify"];
+  "0x00a0...post" [label="1 more", style="dashed"];
+  "0x00a0...pre" [label="9 more", style="dashed"];
+  "0x00b0" [label="Packet \N: player stat update 1 notify"];
+  "0x00b0...post" [label="1 more", style="dashed"];
+  "0x00b0...pre" [label="16 more", style="dashed"];
+  "0x00b1" [label="Packet \N: player stat update 2 notify"];
+  "0x00b1...post" [label="1 more", style="dashed"];
+  "0x00b1...pre" [label="7 more", style="dashed"];
+  "0x00c4" [label="Packet \N: npc click result shop"];
+  "0x00c4...pre" [label="2 more", style="dashed"];
+  "0x00c5" [label="Packet \N: npc shop buy/sell select"];
+  "0x00c5...post" [label="1 more", style="dashed"];
+  "0x00c6" [label="Packet \N: npc shop buy select result", style="filled"];
+  "0x00c8" [label="Packet \N: npc shop buy"];
+  "0x00ca" [label="Packet \N: npc shop buy result"];
+  "0x00ca...post" [label="1 more", style="dashed"];
+  "0x0090" -> "0x0090...post";
+  "0x0090" -> "0x00c4";
+  "0x0090...pre" -> "0x0090";
+  "0x00a0" -> "0x00a0...post";
+  "0x00a0...pre" -> "0x00a0";
+  "0x00b0" -> "0x00b0...post";
+  "0x00b0...pre" -> "0x00b0";
+  "0x00b1" -> "0x00b1...post";
+  "0x00b1...pre" -> "0x00b1";
+  "0x00c4" -> "0x00c5";
+  "0x00c4...pre" -> "0x00c4";
+  "0x00c5" -> "0x00c5...post";
+  "0x00c5" -> "0x00c6";
+  "0x00c6" -> "0x00c8";
+  "0x00c8" -> "0x00a0";
+  "0x00c8" -> "0x00b0";
+  "0x00c8" -> "0x00b1";
+  "0x00c8" -> "0x00ca";
+  "0x00ca" -> "0x00ca...post";
+}

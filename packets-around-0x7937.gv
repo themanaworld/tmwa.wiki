@@ -1,0 +1,13 @@
+digraph
+{
+  node [shape="box"];
+  "0x7936" [label="Packet \N: account state change"];
+  "0x7936...post" [label="1 more", style="dashed"];
+  "0x7936...pre" [label="1 more", style="dashed"];
+  "0x7937" [label="Packet \N: account state change result", style="filled"];
+  "IDLE";
+  "0x7936" -> "0x7936...post";
+  "0x7936" -> "0x7937";
+  "0x7936...pre" -> "0x7936";
+  "0x7937" -> "IDLE";
+}

@@ -1,0 +1,9 @@
+digraph
+{
+  node [shape="box"];
+  "0x00cd" [label="Packet \N: kick result", style="filled"];
+  "GM";
+  "PRETTY";
+  "0x00cd" -> "PRETTY";
+  "GM" -> "0x00cd";
+}

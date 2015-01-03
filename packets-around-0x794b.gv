@@ -1,0 +1,13 @@
+digraph
+{
+  node [shape="box"];
+  "0x794a" [label="Packet \N: ban absolute"];
+  "0x794a...post" [label="1 more", style="dashed"];
+  "0x794a...pre" [label="1 more", style="dashed"];
+  "0x794b" [label="Packet \N: ban absolute result", style="filled"];
+  "IDLE";
+  "0x794a" -> "0x794a...post";
+  "0x794a" -> "0x794b";
+  "0x794a...pre" -> "0x794a";
+  "0x794b" -> "IDLE";
+}

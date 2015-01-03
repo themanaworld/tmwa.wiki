@@ -1,3 +1,10 @@
-Packet 0x00cd: "kick status"
+Packet 0x00cd: "kick result"
 
-UNDOCUMENTED
+pre:  GM
+
+post: PRETTY
+
+Successfully used @kick.
+
+
+![](packets-around-0x00cd.png)

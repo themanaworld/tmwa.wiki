@@ -1,3 +1,10 @@
-Packet 0x794c: "ban relative request"
+Packet 0x794c: "ban relative"
 
-UNDOCUMENTED
+pre:  ADMIN
+
+post: [[Packet 0x2731]], [[Packet 0x794d]]
+
+Ban date end change request (2).
+
+
+![](packets-around-0x794c.png)

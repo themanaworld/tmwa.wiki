@@ -1,0 +1,11 @@
+digraph
+{
+  node [shape="box"];
+  "0x2722" [label="Packet \N: account email change"];
+  "0x2722...post" [label="1 more", style="dashed"];
+  "0x2b0c" [label="Packet \N: change email", style="filled"];
+  "GM";
+  "0x2722" -> "0x2722...post";
+  "0x2b0c" -> "0x2722";
+  "GM" -> "0x2b0c";
+}

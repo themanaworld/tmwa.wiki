@@ -1,0 +1,11 @@
+digraph
+{
+  node [shape="box"];
+  "0x7946" [label="Packet \N: account name lookup"];
+  "0x7946...pre" [label="1 more", style="dashed"];
+  "0x7947" [label="Packet \N: account name lookup result", style="filled"];
+  "IDLE";
+  "0x7946" -> "0x7947";
+  "0x7946...pre" -> "0x7946";
+  "0x7947" -> "IDLE";
+}

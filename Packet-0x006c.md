@@ -1,3 +1,14 @@
-Packet 0x006c: "login error"
+Packet 0x006c: "connect char error"
 
-UNDOCUMENTED
+pre:  [[Packet 0x0065]], [[Packet 0x2713]]
+
+post: PRETTY
+
+Refuse connection.
+
+Status:
+    0: Overpopulated
+    0x42: Auth failed
+
+
+![](packets-around-0x006c.png)

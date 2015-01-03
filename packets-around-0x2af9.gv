@@ -1,0 +1,25 @@
+digraph
+{
+  node [shape="box"];
+  "0x2af8" [label="Packet \N: server connect map"];
+  "0x2af8...post" [label="1 more", style="dashed"];
+  "0x2af8...pre" [label="1 more", style="dashed"];
+  "0x2af9" [label="Packet \N: server connect map result", style="filled"];
+  "0x2afa" [label="Packet \N: map list"];
+  "0x2afb" [label="Packet \N: map list result"];
+  "0x2afb...post" [label="2 more", style="dashed"];
+  "0x2b04" [label="Packet \N: map list notify"];
+  "0x2b04...post" [label="1 more", style="dashed"];
+  "FINISH";
+  "SCRIPT";
+  "0x2af8" -> "0x2af8...post";
+  "0x2af8" -> "0x2af9";
+  "0x2af8...pre" -> "0x2af8";
+  "0x2af9" -> "0x2afa";
+  "0x2af9" -> "FINISH";
+  "0x2af9" -> "SCRIPT";
+  "0x2afa" -> "0x2afb";
+  "0x2afa" -> "0x2b04";
+  "0x2afb" -> "0x2afb...post";
+  "0x2b04" -> "0x2b04...post";
+}

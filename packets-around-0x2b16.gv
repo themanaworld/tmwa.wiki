@@ -1,0 +1,13 @@
+digraph
+{
+  node [shape="box"];
+  "0x2b12" [label="Packet \N: divorce notify"];
+  "0x2b12...post" [label="1 more", style="dashed"];
+  "0x2b12...pre" [label="2 more", style="dashed"];
+  "0x2b16" [label="Packet \N: divorce", style="filled"];
+  "SCRIPT";
+  "0x2b12" -> "0x2b12...post";
+  "0x2b12...pre" -> "0x2b12";
+  "0x2b16" -> "0x2b12";
+  "SCRIPT" -> "0x2b16";
+}

@@ -1,0 +1,13 @@
+digraph
+{
+  node [shape="box"];
+  "0x7953" [label="Packet \N: account info result"];
+  "0x7953...post" [label="1 more", style="dashed"];
+  "0x7953...pre" [label="1 more", style="dashed"];
+  "0x7954" [label="Packet \N: account id info", style="filled"];
+  "ADMIN";
+  "0x7953" -> "0x7953...post";
+  "0x7953...pre" -> "0x7953";
+  "0x7954" -> "0x7953";
+  "ADMIN" -> "0x7954";
+}

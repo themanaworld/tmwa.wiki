@@ -1,3 +1,10 @@
-Packet 0x00f0: "trade complete"
+Packet 0x00f0: "trade complete notify"
 
-UNDOCUMENTED
+pre:  [[Packet 0x00ef]]
+
+post: PRETTY
+
+Trade is finally over.
+
+
+![](packets-around-0x00f0.png)
